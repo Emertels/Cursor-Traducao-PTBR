@@ -1,4 +1,14 @@
 ================================================================================
+ AVISO IMPORTANTE — 10/12/2026
+================================================================================
+O Cursor agora é Grok Build e já possui Português (Brasil) nativo.
+Não é mais necessário aplicar este patch no Grok Build atual: atualize o
+aplicativo e escolha Português (Brasil) nas configurações oficiais.
+Este pacote permanece só como histórico e para versões antigas do Cursor.
+
+O ZCode também passou a ter PT-BR nativo (Z.ai, a partir da 4.2.0).
+Por enquanto, Devin AI e Antigravity continuam sem tradução oficial.
+================================================================================
  PACOTE DE TRADUÇÃO COMPLETO PARA O CURSOR (PORTUGUÊS DO BRASIL - PT-BR)
  Desenvolvido e Personalizado por: Emerson Teles
  Versão: o instalador detecta a versão e o commit instalados

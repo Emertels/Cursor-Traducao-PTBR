@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **O Cursor agora é Grok Build e já possui Português (Brasil) nativo.**
+>
+> Em 30/11/2026 o Cursor passou a se chamar **Grok Build**. Confirmado em **10/12/2026**: o aplicativo oficial passou a incluir o idioma **Português (Brasil) (`pt-BR`)** nativamente — seletor de idiomas, interface principal e demais textos do editor/agentes.
+>
+> **Este recurso é oficial do Grok Build (não é deste patch).** Por isso, **não é mais necessário aplicar esta tradução no Grok Build atual** — basta atualizar o aplicativo e escolher **Português (Brasil)** nas configurações. Este repositório permanece disponível apenas como histórico e para quem ainda usa versões antigas do Cursor sem o idioma nativo.
+>
+> O **ZCode** também passou a ter PT-BR nativo (Z.ai, a partir da 4.2.0). Por enquanto, **Devin AI** e **Antigravity** continuam sem tradução oficial; para esses, os pacotes da comunidade ainda são necessários:
+> - [Devin AI — Tradução PT-BR](https://github.com/Emertels/Devin-Traducao-PTBR)
+> - [Antigravity — Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)
+
+---
+
 # 🖱️ Cursor AI — Tradução para Português do Brasil (PT-BR) 🇧🇷
 ### Versão 1.4.0 — Cursor 3.27.22 — 30/10/2026
 Atualização da camada Glass para 3.27.22, 191 mensagens mapeadas, aviso de atualização traduzido dinamicamente e correção do ponto de entrada do patcher para o bundle 3.27.x. Instalação aplicada e integridade sincronizada.
